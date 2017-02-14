@@ -1,1 +1,3 @@
-Welcome to the xpp-syntax wiki!
+Simple vim highlight syntax for xpo files
+
+
